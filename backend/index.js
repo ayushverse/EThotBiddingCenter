@@ -12,9 +12,9 @@ app.use(cors());
 app.use(express.json());
 
 // Server will start after DB gets connected
-const startServer = () => {
+const startServer = async () => {
     try {
-        connectDB();
+        await connectDB();
         app.listen(PORT, () => {
             console.log(`Server is running on port ${PORT}`);
         });
@@ -24,4 +24,4 @@ const startServer = () => {
     }
 };
 
-startServer();
+void startServer(); //Promise<Void>
