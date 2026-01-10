@@ -2,6 +2,7 @@
     "name": "ethotbc-root",
     "version": "1.0.0",
     "description": "Root for EthotBC project",
+  "type": "module",
     "scripts": {
         "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
         "backend": "cd backend && npm run dev",
