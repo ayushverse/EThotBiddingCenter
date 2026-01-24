@@ -53,7 +53,7 @@ The game session terminates when:
 - Only one active player remains in the room.
 
 ## Winner Determination
-The winner is the player who placed the highest valid bid before the game ended. All bids are validated server-side to ensure fairness, and there are no ties.
+There will be random assigned price for every slot and the person who collect maximum slot will win .
 
 ## Disconnections and Fair Play
 - If a player disconnects during their turn, the server treats the action as a pass if passes are available.
